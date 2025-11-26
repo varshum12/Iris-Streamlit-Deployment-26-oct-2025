@@ -4,7 +4,7 @@ import pandas  as pd
 from utils import predict_species
 import joblib
 
-model  =  joblib.load("/workspaces/Iris-Streamlit-Deployment-26-oct-2025/notebook/iris_model.joblib")
+model  =  joblib.load("notebook/iris_model.joblib")
 
 #  design page  
 
